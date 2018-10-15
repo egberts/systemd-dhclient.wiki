@@ -1,1 +1,0 @@
-![](https://github.com/egberts/systemd-dhclient/blob.master/doc/custom.svg)
