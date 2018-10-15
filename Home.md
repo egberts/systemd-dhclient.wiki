@@ -4,8 +4,6 @@ Welcome to the systemd-dhclient wiki!
 
 ![a](https://github.com/egberts/systemd-dhclient/blob/master/doc/system-dhclient.slice.jpg)
 
-![dhclient@eth1.service](https://github.com/egberts/systemd-dhclient/blob/master/doc/dhclient%40eth1.service.jpg)
-
 ![a](https://github.com/egberts/systemd-dhclient/blob/master/doc/dhclient@eth1.service.jpg)
 
 ![a](https://github.com/egberts/systemd-dhclient/blob/master/doc/sys-subsystem-net-devices-eth1.device.jpg)
