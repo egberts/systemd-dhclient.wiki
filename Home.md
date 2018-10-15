@@ -5,7 +5,7 @@ Welcome to the systemd-dhclient wiki!
 ![dhclient@eth1.service](https://github.com/egberts/systemd-dhclient/blob/master/doc/dhclient%40eth1.service.jpg)
 
 ![a](https://github.com/egberts/systemd-dhclient/blob/master/doc/bind9.service.jpg)
-![a](https://github.com/egberts/systemd-dhclient/blob/master/doc/bind9.service.plot.jpg)
+
 ![a](https://github.com/egberts/systemd-dhclient/blob/master/doc/custom.jpg)
 ![a](https://github.com/egberts/systemd-dhclient/blob/master/doc/dhclient@eth1.service.jpg)
 ![a](https://github.com/egberts/systemd-dhclient/blob/master/doc/networking.service.jpg)
